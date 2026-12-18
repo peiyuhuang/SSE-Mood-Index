@@ -1,0 +1,5 @@
+metric,comparisons,passed,maximum_absolute_error
+pearson_p,10,10,0
+pearson_r,10,10,0
+spearman_p,10,10,0
+spearman_r,10,10,0

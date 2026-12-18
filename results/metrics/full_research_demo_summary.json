@@ -1,0 +1,30 @@
+{
+  "demo_type": "full_historical_reproduction",
+  "primary_model": "DL-02",
+  "research_models": [
+    "B1",
+    "B2",
+    "B3",
+    "DL-01",
+    "DL-02"
+  ],
+  "source_aggregation_records": 1335,
+  "reconstructed_records": 1335,
+  "trading_days": 267,
+  "observed_days_per_model": 266,
+  "valid_days_per_model": 207,
+  "study_start": "2017-03-30",
+  "study_end": "2018-05-04",
+  "primary_first_valid_date": "2017-06-29",
+  "primary_last_valid_date": "2018-05-04",
+  "rolling_window": 60,
+  "rolling_ddof": 0,
+  "comparison_count": 30,
+  "passed_comparisons": 30,
+  "maximum_absolute_error": 0.0,
+  "absolute_tolerance": 1e-06,
+  "original_titles_included": false,
+  "model_retraining_performed": false,
+  "full_dataset_inference_performed": false,
+  "market_correlation_recomputed": false
+}

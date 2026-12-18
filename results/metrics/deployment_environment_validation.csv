@@ -1,0 +1,32 @@
+validation_item,status
+Python version is at least 3.10,PASS
+All expected portable files available,PASS
+All portable Python files parsed successfully,PASS
+All demo notebook code cells parsed successfully,PASS
+Dependency import records available,PASS
+No unresolved third-party imports,PASS
+No Google Colab-specific imports,PASS
+Expected core research dependencies detected,PASS
+Core and notebook dependencies do not overlap,PASS
+All core dependencies installed,PASS
+All requirement specifications syntactically valid,PASS
+All installed dependency versions satisfy requirements,PASS
+No local PyTorch build suffix in portable requirements,PASS
+Core requirements file contains all core packages,PASS
+Notebook requirements contains all additional packages,PASS
+Notebook requirements includes core requirements,PASS
+No duplicate core requirements,PASS
+No duplicate notebook requirements,PASS
+No hardcoded Google Drive paths,PASS
+No Google Colab package requirement,PASS
+No machine-specific wheel or file references,PASS
+Requirements generated from audited dependencies,PASS
+All directly imported third-party modules available,PASS
+Repository imports succeed in independent process,PASS
+All eight repository module imports passed,PASS
+Research-only packages excluded from core requirements,PASS
+All directly detected dependencies retained,PASS
+Portable requirements contain no unrelated package dump,PASS
+Original portable source files unchanged,PASS
+Core requirements file available,PASS
+Notebook requirements file available,PASS

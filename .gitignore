@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded model artifacts
+checkpoints/*
+!checkpoints/README.md
+
+# Model archives
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+
+# Raw and intermediate datasets
+data/*
+!data/README.md
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db

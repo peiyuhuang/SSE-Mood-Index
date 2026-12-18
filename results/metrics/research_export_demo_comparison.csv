@@ -1,0 +1,7 @@
+indicator,comparison_rows,max_absolute_error,absolute_tolerance,status
+bullishness_raw,207,9.020562075079397e-17,1e-06,PASS
+emotion_raw,207,0.0,1e-06,PASS
+attention_raw,207,8.881784197001252e-16,1e-06,PASS
+bullishness_z60,207,4.440892098500626e-16,1e-06,PASS
+emotion_z60,207,4.440892098500626e-16,1e-06,PASS
+attention_z60,207,4.440892098500626e-16,1e-06,PASS

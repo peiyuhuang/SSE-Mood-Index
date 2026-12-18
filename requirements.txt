@@ -1,0 +1,19 @@
+# SSE Mood Index - Core Runtime Dependencies
+#
+# Install with:
+#   python -m pip install -r requirements.txt
+#
+# Python 3.10+ is recommended.
+# Compatibility ranges are proposed.
+# Exact validated versions are recorded in:
+# results/metrics/deployment_environment_versions.csv
+#
+# CPU inference is supported by default.
+# For platform-specific PyTorch installation,
+# refer to https://pytorch.org/get-started/locally/
+
+matplotlib>=3.7,<4
+numpy>=1.26,<3
+pandas>=2.1,<4
+scipy>=1.11,<2
+torch>=2.6,<3

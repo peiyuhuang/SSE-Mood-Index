@@ -1,0 +1,63 @@
+validation_item,status
+Required market columns available,PASS
+Full market dataset contains 267 trading days,PASS
+Common market dataset contains 207 trading days,PASS
+Full market trading dates unique,PASS
+Common market trading dates unique,PASS
+Historical study start date,PASS
+Historical study end date,PASS
+First common valid trading date,PASS
+No infinite market indicator values,PASS
+Portable market input preserves trading dates,PASS
+Portable market input preserves indicator values,PASS
+Compatible Cell 9B output available,PASS
+Reconstructed Mood Index contains 267 days,PASS
+Reconstructed Mood Index dates unique,PASS
+Mood Index and market calendars match,PASS
+Compatible reconstructed outputs are consistent,PASS
+Reference contains ten model-target pairs,PASS
+Reference correlation keys unique,PASS
+Reference observation counts equal 207,PASS
+Reference correlation values finite,PASS
+Portable market script syntax valid,PASS
+No hardcoded Google Drive path,PASS
+No Google Colab dependency,PASS
+No PyTorch or model inference dependency,PASS
+Market demo contains 267 historical trading days,PASS
+Market demo contains 207 common valid trading days,PASS
+Common dates match original Notebook 11,PASS
+All five sentiment models evaluated,PASS
+All ten model-target pairs calculated,PASS
+All observation counts equal 207,PASS
+No missing values in common valid dataset,PASS
+Missing Mood Index observations preserved,PASS
+All 40 numerical comparisons available,PASS
+All 40 numerical comparisons passed,PASS
+All 20 correlation coefficients reproduced,PASS
+All 20 p-values reproduced,PASS
+Five-model comparison generated,PASS
+Four attention ablation metrics generated,PASS
+Attention ablation deltas consistent,PASS
+Figure generated: market_demo_correlation_comparison.png,PASS
+Figure generated: market_demo_primary_scatter.png,PASS
+Standalone market demo executes successfully,PASS
+Standalone script preserves correlation keys,PASS
+Standalone script reproduces correlation results,PASS
+Existing notebook cells preserved,PASS
+Market validation section appended,PASS
+All added market notebook code cells executed,PASS
+Updated demo notebook valid,PASS
+Output available: market_daily_indicators.csv,PASS
+Output available: market_validation_demo.py,PASS
+Output available: market_demo_reference_correlations.csv,PASS
+Output available: market_demo_full_dataset.csv,PASS
+Output available: market_demo_common_dataset.csv,PASS
+Output available: market_demo_correlations.csv,PASS
+Output available: market_demo_model_comparison.csv,PASS
+Output available: market_demo_attention_ablation.csv,PASS
+Output available: deployment_market_reproduction.csv,PASS
+Output available: market_demo_correlation_comparison.png,PASS
+Output available: market_demo_primary_scatter.png,PASS
+Original market research files unmodified,PASS
+Portable market input excludes sentiment columns,PASS
+Market documentation updated,PASS

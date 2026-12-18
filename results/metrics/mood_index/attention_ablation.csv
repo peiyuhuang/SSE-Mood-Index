@@ -1,0 +1,3 @@
+﻿component,without_attention,with_attention,valid_days,pearson,spearman,direction_agreement_pct,mean_signed_difference,mae,rmse,max_absolute_difference,positive_overlap,negative_overlap,same_direction_overlap,opposite_direction_overlap,extreme_union_days,positive_jaccard,negative_jaccard,any_extreme_jaccard,directional_extreme_agreement
+bullishness,DL-01,DL-02,207,0.9906460925933165,0.9904211449167127,98.06763285024155,-0.006358457214669339,0.11669422034307643,0.14655915357479668,0.5920128407202953,7,1,8,0,11,0.875,0.3333333333333333,0.7272727272727273,0.7272727272727273
+emotion,DL-01,DL-02,207,0.9271064068725078,0.9209649749434469,90.82125603864735,0.04104297746006044,0.2867796761004365,0.3759577437008426,1.2615072188072824,1,1,2,0,10,0.25,0.16666666666666666,0.2,0.2

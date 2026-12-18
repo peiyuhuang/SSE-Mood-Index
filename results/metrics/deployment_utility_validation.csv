@@ -1,0 +1,41 @@
+validation_item,status
+Original text normalization,PASS
+Normalization idempotence,PASS
+Vocabulary size,PASS
+Unknown character mapping,PASS
+Right padding,PASS
+Right truncation,PASS
+Empty text rejection,PASS
+Batch encoding shape,PASS
+Original token IDs reproduced,PASS
+Original sequence lengths reproduced,PASS
+Attention mask consistency,PASS
+DL-01 probability reproduction,PASS
+DL-01 sentiment formula,PASS
+DL-01 emotion formula,PASS
+DL-01 confidence formula,PASS
+DL-02 probability reproduction,PASS
+DL-02 sentiment formula,PASS
+DL-02 emotion formula,PASS
+DL-02 confidence formula,PASS
+Daily probability mass conservation,PASS
+Original bullishness formula,PASS
+Original emotion formula,PASS
+Original attention formula,PASS
+Complete trading calendar preserved,PASS
+Missing observation preserved,PASS
+Incomplete rolling window remains NaN,PASS
+First 59 observations remain NaN,PASS
+60-day rolling mean,PASS
+Population standard deviation,PASS
+60-day z-score,PASS
+No future observation leakage,PASS
+Zero variance protection,PASS
+Missing observation rolling policy,PASS
+All five original model indices reproduced,PASS
+Primary trading days,PASS
+Primary observed trading days,PASS
+Primary valid Mood Index days,PASS
+Primary first valid date,PASS
+Primary last valid date,PASS
+Headline index definition,PASS

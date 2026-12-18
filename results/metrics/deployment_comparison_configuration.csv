@@ -1,0 +1,9 @@
+indicator,indicator_type,reference_available,comparison_status
+bullishness_raw,required,True,scheduled
+emotion_raw,required,True,scheduled
+attention_raw,required,True,scheduled
+bullishness_z60,required,True,scheduled
+emotion_z60,required,True,scheduled
+attention_z60,required,True,scheduled
+attention_ma20,optional,False,not_compared_reference_unavailable
+attention_deviation20,optional,False,not_compared_reference_unavailable

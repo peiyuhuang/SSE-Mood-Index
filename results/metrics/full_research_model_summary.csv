@@ -1,0 +1,6 @@
+model_id,model_name,trading_days,observed_days,valid_mood_days,passed_indicators,max_absolute_error
+B1,Lexicon,267,266,207,6,0.0
+B2,TF-IDF + Logistic Regression,267,266,207,6,0.0
+B3,TF-IDF + Naive Bayes,267,266,207,6,0.0
+DL-01,BiGRU,267,266,207,6,0.0
+DL-02,BiGRU + Attention,267,266,207,6,0.0

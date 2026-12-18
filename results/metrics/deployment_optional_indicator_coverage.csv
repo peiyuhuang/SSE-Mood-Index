@@ -1,0 +1,11 @@
+model_id,indicator,reference_available,status,reason
+B1,attention_ma20,False,NOT_COMPARED,Reference column unavailable
+B1,attention_deviation20,False,NOT_COMPARED,Reference column unavailable
+B2,attention_ma20,False,NOT_COMPARED,Reference column unavailable
+B2,attention_deviation20,False,NOT_COMPARED,Reference column unavailable
+B3,attention_ma20,False,NOT_COMPARED,Reference column unavailable
+B3,attention_deviation20,False,NOT_COMPARED,Reference column unavailable
+DL-01,attention_ma20,False,NOT_COMPARED,Reference column unavailable
+DL-01,attention_deviation20,False,NOT_COMPARED,Reference column unavailable
+DL-02,attention_ma20,False,NOT_COMPARED,Reference column unavailable
+DL-02,attention_deviation20,False,NOT_COMPARED,Reference column unavailable

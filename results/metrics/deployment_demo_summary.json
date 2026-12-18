@@ -1,0 +1,29 @@
+{
+  "demo_script": "demo/demo.py",
+  "demo_notebook": "demo/demo.ipynb",
+  "primary_model": "DL-02",
+  "device": "cpu",
+  "sample_data_source": "synthetic_demo",
+  "sample_titles": 240,
+  "trading_days": 80,
+  "posts_per_day": 3,
+  "random_seed": 42,
+  "rolling_window": 60,
+  "valid_bullishness_windows": 21,
+  "valid_emotion_windows": 21,
+  "valid_attention_windows": 0,
+  "attention_limitation": "Constant daily posting activity results in zero rolling variance.",
+  "predicted_sentiment_distribution": {
+    "Bearish": 89,
+    "Bullish": 79,
+    "Neutral": 72
+  },
+  "total_validation_checks": 31,
+  "passed_validation_checks": 31,
+  "standalone_demo_executed": true,
+  "notebook_syntax_validated": true,
+  "notebook_execution_validated": false,
+  "model_retraining_required": false,
+  "original_guba_titles_included": false,
+  "historical_market_evaluation": false
+}

@@ -1,0 +1,95 @@
+validation_item,status
+Required artifact: configuration,PASS
+Required artifact: model,PASS
+Required artifact: utilities,PASS
+Required artifact: main,PASS
+Required artifact: quick_demo,PASS
+Required artifact: full_research_demo,PASS
+Required artifact: market_demo,PASS
+Required artifact: integrated_notebook,PASS
+Required artifact: sample_titles,PASS
+Required artifact: sample_calendar,PASS
+Required artifact: market_input,PASS
+Required artifact: requirements,PASS
+Required artifact: notebook_requirements,PASS
+Required artifact: environment_summary,PASS
+Required artifact: environment_versions,PASS
+Required artifact: quick_demo_summary,PASS
+Required artifact: full_research_summary,PASS
+Required artifact: market_summary,PASS
+Required artifact: market_correlations,PASS
+Required artifact: market_comparison,PASS
+Required artifact: market_ablation,PASS
+Required artifact: primary_mood,PASS
+Required artifact: primary_valid_mood,PASS
+Environment validation previously completed,PASS
+Primary model is DL-02,PASS
+Historical trading-day count is 267,PASS
+Valid primary Mood Index count is 207,PASS
+Synthetic demonstration contains 240 titles,PASS
+Synthetic demonstration contains 80 trading days,PASS
+Quick demo predictions match sample count,PASS
+Market comparison contains five models,PASS
+Market correlations contain ten model-target pairs,PASS
+Market correlations use 207 observations,PASS
+FinFE classification contains all six models,PASS
+Guba classification contains all six models,PASS
+FinFE best model is B2,PASS
+Guba best model is DL-02,PASS
+Market metric available: return_pearson,PASS
+Market metric available: return_spearman,PASS
+Market metric available: breadth_pearson,PASS
+Market metric available: breadth_spearman,PASS
+Pretrained model archive available locally,PASS
+Model archive checksum matches configuration,PASS
+Historical reconstruction comparisons passed,PASS
+Documented repository files exist,PASS
+Model archive integrity verified,PASS
+Archive contains finfe_bigru/bigru_best.pt,PASS
+Archive contains finfe_bigru/bigru_attention_best.pt,PASS
+Archive contains finfe_bigru/finfe_char_vocab.json,PASS
+Archive contains manifest.json,PASS
+Archive uses a consistent internal root,PASS
+Expected outputs available: Quick Inference Demo,PASS
+Expected outputs available: Full Research Demo,PASS
+Expected outputs available: Market Validation Demo,PASS
+README section: Project Overview,PASS
+README section: Quick Start,PASS
+README section: Repository Structure,PASS
+README section: Setup Instructions,PASS
+README section: Pretrained Models,PASS
+README section: How to Run,PASS
+README section: Datasets,PASS
+README section: Model Architecture,PASS
+README section: Training Configuration,PASS
+README section: Research Methodology,PASS
+README section: Research Results,PASS
+README section: Reproducibility,PASS
+README section: Limitations and Future Work,PASS
+README section: Acknowledgments,PASS
+README section: Contributors,PASS
+README section: Data and Model Distribution,PASS
+Balanced code fences: SSE-Mood-Index,PASS
+No private Drive paths: SSE-Mood-Index,PASS
+No unresolved formatting tokens: SSE-Mood-Index,PASS
+Balanced code fences: data,PASS
+No private Drive paths: data,PASS
+No unresolved formatting tokens: data,PASS
+Balanced code fences: checkpoints,PASS
+No private Drive paths: checkpoints,PASS
+No unresolved formatting tokens: checkpoints,PASS
+README includes pretrained model checksum,PASS
+README includes all three demo commands,PASS
+README includes installation instructions,PASS
+README includes notebook installation,PASS
+README includes classification results,PASS
+README includes market correlation results,PASS
+README includes training configuration,PASS
+README distinguishes association from forecasting,PASS
+README explains synthetic attention limitation,PASS
+README explains historical reconstruction scope,PASS
+All relative documentation links resolve,PASS
+Original source and result artifacts unchanged,PASS
+Pretrained model archive unchanged,PASS
+All generated documentation files available,PASS
+Missing download URL explicitly documented,PASS

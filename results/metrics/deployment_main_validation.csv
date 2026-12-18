@@ -1,0 +1,41 @@
+validation_item,status
+Main source syntax,PASS
+Main module import,PASS
+Primary model configuration,PASS
+Supported inference models,PASS
+Module execution help,PASS
+All CLI arguments available,PASS
+Direct script execution help,PASS
+Single-text CLI execution,PASS
+Single-text output CSV,PASS
+Single-text model selection,PASS
+Single-text predicted sentiment,PASS
+Single-text confidence reproduction,PASS
+DL-01 batch CLI execution,PASS
+DL-01 prediction row count,PASS
+DL-01 input order preserved,PASS
+DL-01 probability reproduction,PASS
+DL-01 sentiment labels reproduced,PASS
+DL-02 batch CLI execution,PASS
+DL-02 prediction row count,PASS
+DL-02 input order preserved,PASS
+DL-02 probability reproduction,PASS
+DL-02 sentiment labels reproduced,PASS
+Raw Mood Index CLI execution,PASS
+Raw Mood Index output available,PASS
+Raw Mood Index observed days,PASS
+Raw Mood Index columns,PASS
+No rolling calculation without calendar,PASS
+Calendar-aware CLI execution,PASS
+Complete trading calendar preserved,PASS
+Missing observation preserved,PASS
+Rolling Mood Index columns available,PASS
+Insufficient rolling history remains NaN,PASS
+Invalid model rejected,PASS
+Invalid batch size rejected,PASS
+Missing input file rejected,PASS
+Empty text rejected,PASS
+Calendar without Mood Index rejected,PASS
+Single-text Mood Index rejected,PASS
+Input overwrite rejected,PASS
+Conflicting output paths rejected,PASS

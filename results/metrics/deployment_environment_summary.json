@@ -1,0 +1,171 @@
+{
+  "export_timestamp_utc": "2026-12-18T08:45:51.212679+00:00",
+  "system_environment": {
+    "python_version": "3.13.18",
+    "python_implementation": "CPython",
+    "operating_system": "Linux",
+    "architecture": "x86_64",
+    "python_compiler": "GCC 13.3.0"
+  },
+  "torch_environment": {
+    "torch_version": "2.14.1+cpu",
+    "cuda_available": false,
+    "torch_cuda_version": null,
+    "default_demo_device": "cpu"
+  },
+  "python_source_files_scanned": 8,
+  "notebook_files_scanned": 1,
+  "notebook_code_cells_scanned": 16,
+  "import_records": 61,
+  "core_dependencies": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scipy",
+    "torch"
+  ],
+  "notebook_dependencies": [
+    "ipykernel",
+    "ipython",
+    "jupyter",
+    "nbclient",
+    "nbformat"
+  ],
+  "research_optional_dependencies": [
+    "akshare",
+    "joblib",
+    "openpyxl",
+    "pyarrow",
+    "scikit-learn",
+    "seaborn",
+    "tqdm"
+  ],
+  "core_dependency_count": 5,
+  "notebook_dependency_count": 5,
+  "total_portable_dependency_count": 10,
+  "requirement_specifications": {
+    "ipykernel": "ipykernel>=6,<8",
+    "ipython": "ipython>=7.34,<11",
+    "jupyter": "jupyter>=1,<2",
+    "matplotlib": "matplotlib>=3.7,<4",
+    "nbclient": "nbclient>=0.9,<1",
+    "nbformat": "nbformat>=5.9,<6",
+    "numpy": "numpy>=1.26,<3",
+    "pandas": "pandas>=2.1,<4",
+    "scipy": "scipy>=1.11,<2",
+    "torch": "torch>=2.6,<3"
+  },
+  "installed_package_versions": {
+    "ipykernel": "6.17.1",
+    "ipython": "7.34.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.0",
+    "nbclient": "0.10.4",
+    "nbformat": "5.11.1",
+    "numpy": "2.4.6",
+    "openpyxl": "3.1.5",
+    "packaging": "26.4",
+    "pandas": "2.2.3",
+    "pip": "26.2.2",
+    "pyarrow": "23.0.1",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "seaborn": "0.13.2",
+    "torch": "2.14.1+cpu",
+    "tqdm": "4.67.3"
+  },
+  "missing_core_packages": [],
+  "missing_notebook_packages": [
+    "jupyter"
+  ],
+  "unresolved_imports": 0,
+  "colab_specific_imports": 0,
+  "third_party_import_tests": [
+    {
+      "module": "IPython",
+      "distribution": "ipython",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "matplotlib",
+      "distribution": "matplotlib",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "numpy",
+      "distribution": "numpy",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "pandas",
+      "distribution": "pandas",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "scipy",
+      "distribution": "scipy",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "torch",
+      "distribution": "torch",
+      "status": "PASS",
+      "error": null
+    }
+  ],
+  "repository_import_tests": [
+    {
+      "module": "src",
+      "status": "PASS"
+    },
+    {
+      "module": "src.config",
+      "status": "PASS"
+    },
+    {
+      "module": "src.model",
+      "status": "PASS"
+    },
+    {
+      "module": "src.utils",
+      "status": "PASS"
+    },
+    {
+      "module": "src.main",
+      "status": "PASS"
+    },
+    {
+      "module": "demo/demo.py",
+      "status": "PASS"
+    },
+    {
+      "module": "demo/full_research_demo.py",
+      "status": "PASS"
+    },
+    {
+      "module": "demo/market_validation_demo.py",
+      "status": "PASS"
+    }
+  ],
+  "validation_checks": 31,
+  "passed_validation_checks": 31,
+  "requirements_strategy": "proposed_compatible_ranges_with_exact_environment_snapshot",
+  "dependency_detection_method": "static_ast_import_analysis",
+  "dynamic_import_discovery_complete": false,
+  "minimum_dependency_versions_tested": false,
+  "minimum_python_version_tested": false,
+  "fresh_environment_installation_tested": false,
+  "complete_notebook_execution_tested": false,
+  "current_environment_imports_validated": true,
+  "independent_process_imports_validated": true,
+  "packages_installed_or_upgraded": false,
+  "model_retraining_performed": false,
+  "additional_model_inference_performed": false,
+  "research_results_recalculated": false,
+  "portable_source_files_modified": false
+}

@@ -1,0 +1,12 @@
+# SSE Mood Index - Notebook Dependencies
+#
+# Install with:
+#   python -m pip install -r requirements-notebook.txt
+
+-r requirements.txt
+
+ipykernel>=6,<8
+ipython>=7.34,<11
+jupyter>=1,<2
+nbclient>=0.9,<1
+nbformat>=5.9,<6

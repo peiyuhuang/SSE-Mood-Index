@@ -1,0 +1,50 @@
+validation_item,status
+Daily aggregation record count,PASS
+Original reference record count,PASS
+Five research models available,PASS
+Five reference models available,PASS
+267 trading days per model,PASS
+Unique model-date aggregation records,PASS
+Unique model-date reference records,PASS
+All six reference indicators available,PASS
+Complete historical trading calendar,PASS
+Original study start date,PASS
+Original study end date,PASS
+B1 calendar consistency,PASS
+B2 calendar consistency,PASS
+B3 calendar consistency,PASS
+DL-01 calendar consistency,PASS
+DL-02 calendar consistency,PASS
+Portable daily aggregation exported,PASS
+Portable reference indicators exported,PASS
+Portable trading calendar exported,PASS
+No known post-level columns exported,PASS
+Full research script syntax,PASS
+Full research script created,PASS
+Full research demo execution,PASS
+"All 1,335 research records reconstructed",PASS
+Five research models reconstructed,PASS
+267 reconstructed trading days per model,PASS
+266 observed days per model,PASS
+207 valid Mood Index days per model,PASS
+30 numerical comparisons available,PASS
+All numerical comparisons passed,PASS
+Missing-value patterns reproduced,PASS
+Finite-value patterns reproduced,PASS
+Numerical error within tolerance,PASS
+Primary model is DL-02,PASS
+Primary full trading period,PASS
+Primary valid Mood Index period,PASS
+All primary valid indicators finite,PASS
+Primary headline index reproduced,PASS
+Figure: full_research_primary_mood_index,PASS
+Figure: full_research_cross_model_bullishness,PASS
+Figure: full_research_raw_mood_components,PASS
+Interactive notebook extended,PASS
+Extended notebook syntax valid,PASS
+No hardcoded Google Drive path,PASS
+No Google Colab dependency,PASS
+Reusable utility implementation used,PASS
+No model retraining performed,PASS
+No full-dataset inference performed,PASS
+Research dataset documentation available,PASS

@@ -1,0 +1,52 @@
+{
+  "utility_module": "src/utils.py",
+  "primary_model": "DL-02",
+  "supported_inference_models": [
+    "DL-01",
+    "DL-02"
+  ],
+  "research_models_reproduced": [
+    "B1",
+    "B2",
+    "B3",
+    "DL-01",
+    "DL-02"
+  ],
+  "previous_utility_checks": 33,
+  "total_utility_checks": 40,
+  "passed_utility_checks": 40,
+  "required_indicators": [
+    "bullishness_raw",
+    "emotion_raw",
+    "attention_raw",
+    "bullishness_z60",
+    "emotion_z60",
+    "attention_z60"
+  ],
+  "available_optional_indicators": [],
+  "unavailable_optional_indicators": [
+    "attention_ma20",
+    "attention_deviation20"
+  ],
+  "required_comparisons": 30,
+  "optional_comparisons": 0,
+  "total_reproduction_comparisons": 30,
+  "passed_reproduction_comparisons": 30,
+  "failed_reproduction_comparisons": 0,
+  "maximum_absolute_error": 0.0,
+  "absolute_tolerance": 1e-06,
+  "relative_tolerance": 0.0,
+  "primary_trading_days": 267,
+  "primary_observed_days": 266,
+  "primary_valid_mood_days": 207,
+  "first_valid_date": "2017-06-29",
+  "last_valid_date": "2018-05-04",
+  "rolling_window": 60,
+  "rolling_min_periods": 60,
+  "rolling_ddof": 0,
+  "rolling_center": false,
+  "model_retraining_required": false,
+  "full_dataset_inference_required": false,
+  "reproduction_scope": "Mood Index reconstruction from existing daily sentiment probability mass",
+  "optional_indicator_policy": "Compare only when the corresponding original reference column is available"
+}

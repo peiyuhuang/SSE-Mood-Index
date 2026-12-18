@@ -1,0 +1,92 @@
+{
+  "export_timestamp_utc": "2026-12-18T08:53:05.876539+00:00",
+  "project_title": "Shanghai Composite Mood Index",
+  "repository_url": "https://github.com/peiyuhuang/SSE-Mood-Index",
+  "documentation_generated": true,
+  "documentation_files": [
+    "README.md",
+    "data/README.md",
+    "checkpoints/README.md"
+  ],
+  "readme_sections": [
+    "Project Overview",
+    "Quick Start",
+    "Repository Structure",
+    "Setup Instructions",
+    "Pretrained Models",
+    "How to Run",
+    "Datasets",
+    "Model Architecture",
+    "Training Configuration",
+    "Research Methodology",
+    "Research Results",
+    "Reproducibility",
+    "Limitations and Future Work",
+    "Acknowledgments",
+    "Contributors",
+    "Data and Model Distribution"
+  ],
+  "readme_lines": 912,
+  "readme_size_bytes": 25556,
+  "contributors": [
+    "Pei-Yu Huang",
+    "Hao Wang"
+  ],
+  "primary_model": "DL-02",
+  "finfe_best_model": "B2",
+  "finfe_best_macro_f1": 0.6921358223214155,
+  "guba_best_model": "DL-02",
+  "guba_best_macro_f1": 0.5968142968142968,
+  "finfe_attention_gain_pp": 2.950283626716377,
+  "guba_attention_gain_pp": 3.497770432754943,
+  "historical_trading_days": 267,
+  "valid_trading_days": 207,
+  "study_start": "2017-03-30",
+  "study_end": "2018-05-04",
+  "valid_start": "2017-06-29",
+  "valid_end": "2018-05-04",
+  "market_best_models": {
+    "return_pearson": "DL-02",
+    "return_spearman": "DL-02",
+    "breadth_pearson": "B2",
+    "breadth_spearman": "B2"
+  },
+  "primary_market_correlations": {
+    "return_pearson": 0.489594658028273,
+    "return_spearman": 0.5020023595371844,
+    "breadth_pearson": 0.4786030107020158,
+    "breadth_spearman": 0.483898081218058
+  },
+  "historical_reproduction_comparisons": 30,
+  "historical_reproduction_passed": 30,
+  "historical_reproduction_max_error": 0.0,
+  "model_archive": "SSE-Mood-Index-Pretrained-Models.zip",
+  "model_archive_size_bytes": 20008644,
+  "model_archive_sha256": "fe349f6a37438c03c37f794b1fc21cbb6bf31da3d32a9460c9dacc5921d822f9",
+  "model_download_url_configured": false,
+  "model_download_url": "",
+  "model_download_accessibility_verified": false,
+  "redistribution_permissions_verified": false,
+  "missing_source_urls": [
+    "FinFE dataset",
+    "Guba dataset",
+    "Original research repository"
+  ],
+  "documentation_release_checks_complete": false,
+  "release_blockers": [
+    "Pretrained model download URL is missing.",
+    "Public model download accessibility has not been verified.",
+    "Data and model redistribution permissions have not been verified.",
+    "Source URLs require confirmation: FinFE dataset, Guba dataset, Original research repository"
+  ],
+  "relative_links_validated": 29,
+  "validation_checks": 94,
+  "passed_validation_checks": 94,
+  "original_artifacts_modified": false,
+  "model_retraining_performed": false,
+  "additional_model_inference_performed": false,
+  "research_results_recalculated": false,
+  "fresh_environment_installation_tested": false,
+  "complete_notebook_execution_tested": false,
+  "public_repository_uploaded": false
+}

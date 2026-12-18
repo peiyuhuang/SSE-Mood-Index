@@ -1,0 +1,9 @@
+category,artifact_type,artifact_count,total_bytes,total_kb
+finfe,figure,2,616734,602.28
+finfe,metric,8,7710,7.53
+guba,figure,3,492699,481.15
+guba,metric,4,7616,7.44
+market,figure,6,3260140,3183.73
+market,metric,6,5106,4.99
+mood_index,figure,6,3408593,3328.7
+mood_index,metric,7,199842,195.16

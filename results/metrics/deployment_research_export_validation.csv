@@ -1,0 +1,38 @@
+validation_item,status
+All required research artifacts available,PASS
+No duplicate destination paths,PASS
+Only CSV and PNG research artifacts selected,PASS
+Source and destination paths are different,PASS
+All selected artifacts readable,PASS
+All resolved artifacts exported,PASS
+All copied file checksums match,PASS
+FinFE six-model evaluation available,PASS
+Guba six-model evaluation available,PASS
+Original primary Mood Index has 267 rows,PASS
+Original valid Mood Index has 207 rows,PASS
+Primary Mood Index dates unique,PASS
+Valid Mood Index dates unique,PASS
+Original study period start date,PASS
+Original study period end date,PASS
+First valid Mood Index date,PASS
+All six Mood Index indicators available,PASS
+All valid Mood Index indicators finite,PASS
+Original and demo valid dates identical,PASS
+Original vs demo: bullishness_raw,PASS
+Original vs demo: emotion_raw,PASS
+Original vs demo: attention_raw,PASS
+Original vs demo: bullishness_z60,PASS
+Original vs demo: emotion_z60,PASS
+Original vs demo: attention_z60,PASS
+Original market correlation results available,PASS
+Existing deployment and demo files preserved,PASS
+Original research source checksums preserved,PASS
+All exported artifact checksums verified,PASS
+No model checkpoints included in results export,PASS
+Research artifact manifest available,PASS
+Research category summary available,PASS
+Research results documentation available,PASS
+All four research categories represented,PASS
+All required artifacts exported,PASS
+All six original-demo comparisons passed,PASS
+All exported artifacts available,PASS

@@ -1,0 +1,20 @@
+package,category,installed,installed_version,description,requirement,specification_source,requirement_validation
+akshare,research_optional,False,,Original market data collection,,,
+ipykernel,notebook,True,6.17.1,Python notebook kernel,"ipykernel>=6,<8",proposed_compatibility_range,PASS
+ipython,notebook,True,7.34.0,Interactive notebook display,"ipython>=7.34,<11",proposed_compatibility_range,PASS
+joblib,research_optional,True,1.6.0,Serialized baseline model artifacts,,,
+jupyter,notebook,False,,Notebook execution interface,"jupyter>=1,<2",proposed_compatibility_range,NOT_INSTALLED
+matplotlib,core,True,3.10.0,Research visualization,"matplotlib>=3.7,<4",proposed_compatibility_range,PASS
+nbclient,notebook,True,0.10.4,Programmatic notebook execution,"nbclient>=0.9,<1",proposed_compatibility_range,PASS
+nbformat,notebook,True,5.11.1,Notebook structure validation,"nbformat>=5.9,<6",proposed_compatibility_range,PASS
+numpy,core,True,2.4.6,Numerical operations,"numpy>=1.26,<3",proposed_compatibility_range,PASS
+openpyxl,research_optional,True,3.1.5,Excel file processing,,,
+packaging,environment_tool,True,26.4,Package version validation,,,
+pandas,core,True,2.2.3,Tabular data and rolling Mood Index,"pandas>=2.1,<4",proposed_compatibility_range,PASS
+pip,environment_tool,True,26.2.2,,,,
+pyarrow,research_optional,True,23.0.1,Original Parquet datasets,,,
+scikit-learn,research_optional,True,1.6.1,Original baseline models,,,
+scipy,core,True,1.16.3,Statistical correlation analysis,"scipy>=1.11,<2",proposed_compatibility_range,PASS
+seaborn,research_optional,True,0.13.2,Original research visualization,,,
+torch,core,True,2.14.1+cpu,Pretrained BiGRU model inference,"torch>=2.6,<3",proposed_compatibility_range,PASS
+tqdm,research_optional,True,4.67.3,Research progress reporting,,,

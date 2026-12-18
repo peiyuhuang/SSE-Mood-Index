@@ -1,0 +1,3 @@
+model_id,model_class,parameter_count,best_epoch,best_val_macro_f1,strict_loading,exact_weight_match,cpu_inference,validation_status
+DL-01,BiGRUClassifier,790659,8,0.6916414568660226,True,True,True,PASS
+DL-02,BiGRUAttentionClassifier,823683,9,0.6976902175708313,True,True,True,PASS

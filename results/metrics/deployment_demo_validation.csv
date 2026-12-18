@@ -1,0 +1,32 @@
+validation_item,status
+Expected sample size,PASS
+Unique post IDs,PASS
+Expected trading days,PASS
+Complete daily observations,PASS
+All sample dates in trading calendar,PASS
+No missing titles,PASS
+Synthetic source explicitly identified,PASS
+All synthetic categories represented,PASS
+Demo script syntax,PASS
+Demo notebook created,PASS
+All notebook code cells have valid syntax,PASS
+Standalone demo execution,PASS
+Prediction output exists,PASS
+All sample titles predicted,PASS
+Prediction order preserved,PASS
+Primary model used,PASS
+All probabilities finite,PASS
+Probability range valid,PASS
+Probability sums equal one,PASS
+Confidence matches maximum probability,PASS
+Mood Index output exists,PASS
+Complete 80-day trading calendar,PASS
+All trading days observed,PASS
+Daily post counts reproduced,PASS
+First 59 bullishness windows remain NaN,PASS
+21 valid bullishness rolling windows,PASS
+21 valid emotion rolling windows,PASS
+Constant attention variance handled,PASS
+Headline Mood Index definition,PASS
+Sentiment distribution figure available,PASS
+Mood Index figure available,PASS

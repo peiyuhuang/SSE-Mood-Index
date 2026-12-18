@@ -1,0 +1,97 @@
+comparison,column,max_absolute_error,status,verified_status
+Standalone quick predictions,p_bearish,0.0,PASS,PASS
+Standalone quick predictions,p_neutral,0.0,PASS,PASS
+Standalone quick predictions,p_bullish,0.0,PASS,PASS
+Standalone quick predictions,sentiment_score,0.0,PASS,PASS
+Standalone quick predictions,emotion_score,0.0,PASS,PASS
+Standalone quick predictions,confidence,0.0,PASS,PASS
+Standalone quick mood,bullishness_raw,0.0,PASS,PASS
+Standalone quick mood,emotion_raw,0.0,PASS,PASS
+Standalone quick mood,attention_raw,0.0,PASS,PASS
+Standalone quick mood,bullishness_z60,0.0,PASS,PASS
+Standalone quick mood,emotion_z60,0.0,PASS,PASS
+Standalone quick mood,attention_z60,,PASS,PASS
+Standalone historical mood,bullishness_raw,0.0,PASS,PASS
+Standalone historical mood,emotion_raw,0.0,PASS,PASS
+Standalone historical mood,attention_raw,0.0,PASS,PASS
+Standalone historical mood,bullishness_z60,0.0,PASS,PASS
+Standalone historical mood,emotion_z60,0.0,PASS,PASS
+Standalone historical mood,attention_z60,0.0,PASS,PASS
+Standalone primary mood,bullishness_raw,0.0,PASS,PASS
+Standalone primary mood,emotion_raw,0.0,PASS,PASS
+Standalone primary mood,attention_raw,0.0,PASS,PASS
+Standalone primary mood,bullishness_z60,0.0,PASS,PASS
+Standalone primary mood,emotion_z60,0.0,PASS,PASS
+Standalone primary mood,attention_z60,0.0,PASS,PASS
+Standalone primary valid mood,bullishness_raw,0.0,PASS,PASS
+Standalone primary valid mood,emotion_raw,0.0,PASS,PASS
+Standalone primary valid mood,attention_raw,0.0,PASS,PASS
+Standalone primary valid mood,bullishness_z60,0.0,PASS,PASS
+Standalone primary valid mood,emotion_z60,0.0,PASS,PASS
+Standalone primary valid mood,attention_z60,0.0,PASS,PASS
+Standalone market coefficients,pearson_r,0.0,PASS,PASS
+Standalone market coefficients,spearman_r,0.0,PASS,PASS
+Standalone market p-values,pearson_p,0.0,PASS,PASS
+Standalone market p-values,spearman_p,0.0,PASS,PASS
+Standalone market comparison,return_pearson,0.0,PASS,PASS
+Standalone market comparison,return_spearman,0.0,PASS,PASS
+Standalone market comparison,breadth_pearson,0.0,PASS,PASS
+Standalone market comparison,breadth_spearman,0.0,PASS,PASS
+Standalone market attention ablation,without_attention,0.0,PASS,PASS
+Standalone market attention ablation,with_attention,0.0,PASS,PASS
+Standalone market attention ablation,delta,0.0,PASS,PASS
+Standalone common market data,daily_return,0.0,PASS,PASS
+Standalone common market data,market_breadth,0.0,PASS,PASS
+Standalone common market data,bullishness_z60_b1,0.0,PASS,PASS
+Standalone common market data,bullishness_z60_b2,0.0,PASS,PASS
+Standalone common market data,bullishness_z60_b3,0.0,PASS,PASS
+Standalone common market data,bullishness_z60_dl_01,0.0,PASS,PASS
+Standalone common market data,bullishness_z60_dl_02,0.0,PASS,PASS
+Notebook vs standalone quick predictions,p_bearish,0.0,PASS,PASS
+Notebook vs standalone quick predictions,p_neutral,0.0,PASS,PASS
+Notebook vs standalone quick predictions,p_bullish,0.0,PASS,PASS
+Notebook vs standalone quick predictions,sentiment_score,0.0,PASS,PASS
+Notebook vs standalone quick predictions,emotion_score,0.0,PASS,PASS
+Notebook vs standalone quick predictions,confidence,0.0,PASS,PASS
+Notebook vs standalone quick mood,bullishness_raw,0.0,PASS,PASS
+Notebook vs standalone quick mood,emotion_raw,0.0,PASS,PASS
+Notebook vs standalone quick mood,attention_raw,0.0,PASS,PASS
+Notebook vs standalone quick mood,bullishness_z60,0.0,PASS,PASS
+Notebook vs standalone quick mood,emotion_z60,0.0,PASS,PASS
+Notebook vs standalone quick mood,attention_z60,,PASS,PASS
+Notebook vs standalone historical mood,bullishness_raw,0.0,PASS,PASS
+Notebook vs standalone historical mood,emotion_raw,0.0,PASS,PASS
+Notebook vs standalone historical mood,attention_raw,0.0,PASS,PASS
+Notebook vs standalone historical mood,bullishness_z60,0.0,PASS,PASS
+Notebook vs standalone historical mood,emotion_z60,0.0,PASS,PASS
+Notebook vs standalone historical mood,attention_z60,0.0,PASS,PASS
+Notebook vs standalone primary mood,bullishness_raw,0.0,PASS,PASS
+Notebook vs standalone primary mood,emotion_raw,0.0,PASS,PASS
+Notebook vs standalone primary mood,attention_raw,0.0,PASS,PASS
+Notebook vs standalone primary mood,bullishness_z60,0.0,PASS,PASS
+Notebook vs standalone primary mood,emotion_z60,0.0,PASS,PASS
+Notebook vs standalone primary mood,attention_z60,0.0,PASS,PASS
+Notebook vs standalone primary valid mood,bullishness_raw,0.0,PASS,PASS
+Notebook vs standalone primary valid mood,emotion_raw,0.0,PASS,PASS
+Notebook vs standalone primary valid mood,attention_raw,0.0,PASS,PASS
+Notebook vs standalone primary valid mood,bullishness_z60,0.0,PASS,PASS
+Notebook vs standalone primary valid mood,emotion_z60,0.0,PASS,PASS
+Notebook vs standalone primary valid mood,attention_z60,0.0,PASS,PASS
+Notebook vs standalone market coefficients,pearson_r,0.0,PASS,PASS
+Notebook vs standalone market coefficients,spearman_r,0.0,PASS,PASS
+Notebook vs standalone market p-values,pearson_p,0.0,PASS,PASS
+Notebook vs standalone market p-values,spearman_p,0.0,PASS,PASS
+Notebook vs standalone market comparison,return_pearson,0.0,PASS,PASS
+Notebook vs standalone market comparison,return_spearman,0.0,PASS,PASS
+Notebook vs standalone market comparison,breadth_pearson,0.0,PASS,PASS
+Notebook vs standalone market comparison,breadth_spearman,0.0,PASS,PASS
+Notebook vs standalone market attention ablation,without_attention,0.0,PASS,PASS
+Notebook vs standalone market attention ablation,with_attention,0.0,PASS,PASS
+Notebook vs standalone market attention ablation,delta,0.0,PASS,PASS
+Notebook vs standalone common market data,daily_return,0.0,PASS,PASS
+Notebook vs standalone common market data,market_breadth,0.0,PASS,PASS
+Notebook vs standalone common market data,bullishness_z60_b1,0.0,PASS,PASS
+Notebook vs standalone common market data,bullishness_z60_b2,0.0,PASS,PASS
+Notebook vs standalone common market data,bullishness_z60_b3,0.0,PASS,PASS
+Notebook vs standalone common market data,bullishness_z60_dl_01,0.0,PASS,PASS
+Notebook vs standalone common market data,bullishness_z60_dl_02,0.0,PASS,PASS

@@ -1,0 +1,8 @@
+validation_item,status
+Attention shape,PASS
+Finite attention weights,PASS
+Nonnegative attention weights,PASS
+Attention normalization,PASS
+Padding attention is zero,PASS
+Automatic mask consistency,PASS
+Probability consistency,PASS
